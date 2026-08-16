@@ -4,7 +4,7 @@
 
 //------------------------------------------------------------------------------
 
-#ifdef ARDUINO_NUCLEO_H743ZI2
+#if defined(ARDUINO_NUCLEO_H743ZI2) || defined(ARDUINO_NUCLEO_H753ZI)
   #include "ACANFD_STM32_NUCLEO_H743ZI2-objects.h"
 #elif defined (ARDUINO_NUCLEO_G431KB)
   #include "ACANFD_STM32_NUCLEO_G431KB-objects.h"

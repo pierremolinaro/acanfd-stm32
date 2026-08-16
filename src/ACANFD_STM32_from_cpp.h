@@ -4,7 +4,7 @@
 
 //------------------------------------------------------------------------------
 
-#ifdef ARDUINO_NUCLEO_H743ZI2
+#if defined(ARDUINO_NUCLEO_H743ZI2) || defined(ARDUINO_NUCLEO_H753ZI)
   #include "ACANFD-STM32-programmable-ram-sections.h"
 #elif defined (ARDUINO_NUCLEO_G431KB)
   #include "ACANFD-STM32-fixed-ram-sections.h"
